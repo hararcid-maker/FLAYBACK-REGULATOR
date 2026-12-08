@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "FLAYBACK_arge")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/FLAYBACK_arge.pretty")(options "")(descr "Proje footprintleri"))
+)

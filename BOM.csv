@@ -1,0 +1,49 @@
+﻿Referans;Adet;Değer;Footprint;Datasheet
+C1 C4;2;1nF;C_Disc_D5.0mm_W2.5mm_P5.00mm;
+C2 C7 C11 C14;4;100nF;C_Disc_D5.0mm_W2.5mm_P5.00mm;
+C3;1;470pF;C_Disc_D5.0mm_W2.5mm_P5.00mm;
+C5;1;220uF/250V;CP_Radial_D18.0mm_P7.50mm;
+C6;1;470nF;C_Rect_L19.0mm_W9.0mm_P15.00mm_MKS4;
+C8;1;100uF;CP_Radial_D6.3mm_P2.50mm;
+C9 C20 C21;3;470uF/50V;CP_Radial_D12.5mm_P5.00mm;
+C10;1;470uF;CP_Radial_D12.5mm_P5.00mm;
+C12;1;22pF;C_Disc_D5.0mm_W2.5mm_P5.00mm;
+C13;1;4.7nF;C_Disc_D5.0mm_W2.5mm_P5.00mm;
+C22;1;100nF/250V;C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4;
+C23;1;2.2nF;C_Disc_D8.0mm_W5.0mm_P7.50mm;
+D1;1;6A10;D_DO-201AD_P15.24mm_Horizontal;https://diodes.com/datasheet/download/6A6.pdf
+D2 D4;2;UF4007;D_DO-41_SOD81_P10.16mm_Horizontal;https://www.vishay.com/docs/88755/uf4001.pdf
+D3;1;20V;D_DO-41_SOD81_P10.16mm_Horizontal;https://www.vishay.com/docs/85816/1n4728a.pdf
+D5 D6;2;MUR1560G;TO-220-2_Vertical;https://www.onsemi.com/download/data-sheet/pdf/mur1520-d.pdf
+D7 D10;2;18V;D_DO-41_SOD81_P10.16mm_Horizontal;https://www.vishay.com/docs/85816/1n4728a.pdf
+D8;1;5KP170A;D_DO-201AD_P15.24mm_Horizontal;https://www.farnell.com/datasheets/1814166.pdf
+D9;1;5KP28A;D_DO-201AD_P15.24mm_Horizontal;https://www.farnell.com/datasheets/1814166.pdf
+D11;1;5.1V;D_DO-41_SOD81_P10.16mm_Horizontal;https://www.vishay.com/docs/85816/1n4728a.pdf
+F1;1;5A T;Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open;https://www.schurter.com/en/datasheet/typ_OGN.pdf
+J1 J2;2;Conn_01x02_Pin;TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal;https://www.phoenixcontact.com/us/products/1715721/pdf
+L1;1;2.2uH;L_Radial_D10.0mm_P5.00mm_Neosid_SD12_style3;
+Q1 Q4 Q5;3;PN2222A;TO-92_Inline;https://www.farnell.com/datasheets/1845309.pdf
+Q2;1;IRFP460;TO-247-3_Vertical;https://www.vishay.com/docs/91237/91237.pdf
+Q3;1;MJE340;TO-126-3_Vertical;https://www.onsemi.com/pdf/datasheet/mje340-d.pdf
+R1 R24 R25 R27;4;10k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R4;1;15k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R5;1;1k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R6;1;18k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R7 R15;2;10;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R8;1;56k;R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal;
+R9 R18 R26;3;33k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R10;1;4.7k/5W;R_Axial_Power_L25.0mm_W9.0mm_P30.48mm;
+R11;1;330K;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R12 R13 R14;3;0.47R;R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal;
+R16;1;2.7k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R17;1;4.7k/0.5W;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R19;1;3.3k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R20;1;150k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R21 R22 R28;3;68k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R23;1;20k;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+RV1;1;1k;Potentiometer_Bourns_3296W_Vertical;https://www.bourns.com/docs/product-datasheets/3296.pdf
+T1;1;Transformer_1P_2S;PinHeader_1x06_P2.54mm_Vertical;
+TP_24V1 TP_COMP1 TP_CS1 TP_GATE1 TP_GND1 TP_GNDA1 TP_VCC1 TP_VIN1 TP_VREF1;9;TestPoint;TestPoint_THTPad_D2.0mm_Drill1.0mm;
+U1;1;UC3842_DIP8;DIP-8_W7.62mm_Socket;https://www.ti.com/lit/ds/symlink/uc3842.pdf
+U2;1;PC817;DIP-4_W7.62mm_Socket;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8886/PC817X.pdf
+U3 U4;2;TL431LP;TO-92_Inline;https://www.ti.com/lit/ds/symlink/tl431.pdf

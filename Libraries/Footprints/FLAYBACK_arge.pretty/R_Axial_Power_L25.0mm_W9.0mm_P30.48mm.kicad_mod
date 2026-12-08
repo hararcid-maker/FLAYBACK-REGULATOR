@@ -1,0 +1,167 @@
+(footprint "R_Axial_Power_L25.0mm_W9.0mm_P30.48mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Resistor, Axial_Power series, Box, pin pitch=30.48mm, 7W, length*width*height=25*9*9mm^3, http://cdn-reichelt.de/documents/datenblatt/B400/5WAXIAL_9WAXIAL_11WAXIAL_17WAXIAL%23YAG.pdf")
+	(tags "Resistor Axial_Power series Box pin pitch 30.48mm 7W length 25mm width 9mm height 9mm")
+	(property "Reference" "REF**"
+		(at 15.24 -5.62 0)
+		(layer "F.SilkS")
+		(uuid "08ad09e2-4570-4167-902b-3bfc5f3f6b35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Axial_Power_L25.0mm_W9.0mm_P30.48mm"
+		(at 15.24 5.62 0)
+		(layer "F.Fab")
+		(uuid "205e6e83-3c31-4b6d-8160-2a63113f3877")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ccff26f-dad2-4881-8563-75f42e52f487")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ff4ac61-f81d-4dfa-bf35-3e35851d2193")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 29.04 0)
+		(end 27.86 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e25c3eb8-5e6d-4ff9-861a-967c00b4da49")
+	)
+	(fp_line
+		(start 1.44 0)
+		(end 2.62 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0b9eccb-0848-49d1-b818-e8d811df7da4")
+	)
+	(fp_rect
+		(start 2.62 -4.62)
+		(end 27.86 4.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "23667e18-7579-44bd-90c7-16339eae5175")
+	)
+	(fp_rect
+		(start -1.45 -4.75)
+		(end 31.94 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "23e803cf-1104-4aa0-80c6-b2bc45458e4b")
+	)
+	(fp_line
+		(start 30.48 0)
+		(end 27.74 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f72c1ea-e813-43eb-9dd2-dada71c160ad")
+	)
+	(fp_line
+		(start 0 0)
+		(end 2.74 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "814434a9-bd7e-420f-9ff9-9e3045fd094b")
+	)
+	(fp_rect
+		(start 2.74 -4.5)
+		(end 27.74 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "90bd633f-1901-45b3-8af2-28ecae992668")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 15.24 0 0)
+		(layer "F.Fab")
+		(uuid "fc6b2fc4-5f4f-4697-b95d-1b9e7bbfa67f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a994e401-7cb2-4218-a29d-546b5867da54")
+	)
+	(pad "2" thru_hole circle
+		(at 30.48 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e838bdbb-4966-4238-9c03-c947f1099af6")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/3DModels/R_Axial_Power_L25.0mm_W9.0mm_P30.48mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

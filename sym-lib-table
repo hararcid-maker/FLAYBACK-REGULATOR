@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "FLAYBACK_arge")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/FLAYBACK_arge.kicad_sym")(options "")(descr "Proje sembolleri"))
+)

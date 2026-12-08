@@ -1,0 +1,156 @@
+(footprint "C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=7.50mm, length*width=10.3*4.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 7.50mm length 10.3mm width 4.5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 3.75 -3.5 180)
+		(layer "F.SilkS")
+		(uuid "11935b4a-1c43-4c02-aa33-5c58aea77144")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4"
+		(at 3.75 3.5 180)
+		(layer "F.Fab")
+		(uuid "daffca42-5346-4bdc-b3ca-812053094613")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a41b7ee9-1e6d-478c-bde4-46b183523233")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eaca509f-3a2d-4902-bf40-6dd52ac5ca24")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 9.02 2.37)
+		(end -1.52 2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72d5a81a-7259-424c-83c4-6988eaf3ca42")
+	)
+	(fp_line
+		(start 9.02 -2.37)
+		(end 9.02 2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d302b504-42b0-4f27-97e6-21dea41df9e4")
+	)
+	(fp_line
+		(start -1.52 2.37)
+		(end -1.52 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2adc67fa-88b5-4dd2-8479-bc193af62379")
+	)
+	(fp_line
+		(start -1.52 -2.37)
+		(end 9.02 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81b0b447-5826-4585-b2b0-5093070ca567")
+	)
+	(fp_rect
+		(start -1.66 -2.5)
+		(end 9.15 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d4bcb647-94b0-4f9d-bb45-43cf53a1103a")
+	)
+	(fp_rect
+		(start -1.4 -2.25)
+		(end 8.9 2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7a67e6ff-d40e-4f77-8921-5302bf46b34d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.745 0 180)
+		(layer "F.Fab")
+		(uuid "0a5dd0e8-7a4c-45cf-b8cf-211f079b40a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0a939b3e-ac6c-4393-8645-ed4cb95b214d")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e397b26c-473a-4428-af0a-2e36c5be58ab")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/3DModels/C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

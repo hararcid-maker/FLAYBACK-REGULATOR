@@ -1,0 +1,234 @@
+(footprint "TO-247-3_Vertical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TO-247-3, Vertical, RM 5.45mm, see https://toshiba.semicon-storage.com/us/product/mosfet/to-247-4l.html, generated with kicad-footprint-generator TO_SOT_THT_generate.py")
+	(tags "TO-247-3 Vertical RM 5.45mm")
+	(property "Reference" "REF**"
+		(at 5.45 -3.28 0)
+		(layer "F.SilkS")
+		(uuid "e38708ba-9c46-4a64-8fd6-829d0cef5c9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-247-3_Vertical"
+		(at 5.45 3.65 0)
+		(layer "F.Fab")
+		(uuid "dfad2305-e4a0-419c-a6b0-680715469e73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b3f75cf7-d463-4e22-b24f-b618f3e2678c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8de23a7d-0f41-489b-b682-33bf5ef52e4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 13.51 -2.44)
+		(end 13.51 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22d07e5a-7021-480a-8c5f-ffcd45599a90")
+	)
+	(fp_line
+		(start 12.41 -2.44)
+		(end 13.51 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "906852a1-866e-46a3-aade-ebe6e30c237c")
+	)
+	(fp_line
+		(start 7.255 -2.44)
+		(end 7.255 -2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c99f4f38-1e26-4ac1-9e1a-532efb4d593e")
+	)
+	(fp_line
+		(start 6.96 -2.44)
+		(end 9.39 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "baa5deb8-55b1-43e1-9bb7-051d52a1f1da")
+	)
+	(fp_line
+		(start 3.645 -2.44)
+		(end 3.645 -2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27bd839a-315e-440d-9901-f71eeafbc478")
+	)
+	(fp_line
+		(start 1.51 -2.44)
+		(end 3.94 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f850e35-53f4-4b5d-b25a-ead6d3947648")
+	)
+	(fp_line
+		(start -2.61 -2.44)
+		(end -1.51 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffd7eff1-2063-4e1d-9ad8-79fe577961f7")
+	)
+	(fp_line
+		(start 13.51 2.81)
+		(end -2.61 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec0f737f-3f63-44d8-8587-30dfeed12542")
+	)
+	(fp_line
+		(start -2.61 2.81)
+		(end -2.61 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f26005d-922a-4b68-ad64-929dbd3a56f3")
+	)
+	(fp_rect
+		(start -2.75 -2.58)
+		(end 13.65 2.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18ff686d-dfed-4495-a869-ac42d1f62d0a")
+	)
+	(fp_line
+		(start 7.255 -2.33)
+		(end 7.255 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "29c9bb49-c159-47dc-9b00-57dc92b80a68")
+	)
+	(fp_line
+		(start 3.645 -2.33)
+		(end 3.645 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f7caded1-240f-4efe-96cf-8099c7cfec71")
+	)
+	(fp_rect
+		(start -2.5 -2.33)
+		(end 13.4 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fe05d942-f77c-47d2-be4e-11b8d2144cec")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.45 0.19 0)
+		(layer "F.Fab")
+		(uuid "ae69dfb2-ce31-4f9b-82fb-7526fa60375e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0fbbd2a5-034c-488c-a093-fb145c045361")
+	)
+	(pad "2" thru_hole oval
+		(at 5.45 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ec706ae7-1c10-4286-92a5-8c749a7d321f")
+	)
+	(pad "3" thru_hole oval
+		(at 10.9 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "df0af0d6-e099-4a57-8fe5-b7464c5fca98")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/3DModels/TO-247-3_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

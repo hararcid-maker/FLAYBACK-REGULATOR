@@ -1,0 +1,204 @@
+(footprint "TO-126-3_Vertical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TO-126-3, Vertical, RM 2.28mm, see https://www.diodes.com/assets/Package-Files/TO126.pdf, generated with kicad-footprint-generator TO_SOT_THT_generate.py")
+	(tags "TO-126-3 Vertical RM 2.28mm")
+	(property "Reference" "REF**"
+		(at 2.28 -2.95 0)
+		(layer "F.SilkS")
+		(uuid "b6eb0406-e430-4f0c-b0ae-4286acd3b4ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-126-3_Vertical"
+		(at 2.28 2.2 0)
+		(layer "F.Fab")
+		(uuid "76da980f-277a-4bfa-8dbc-cade1aaeb557")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a9798db-7cd0-433b-90f2-781a2d3da01a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b493195-5ade-4435-8062-b1cd555b91ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 6.39 -2.11)
+		(end 6.39 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d840dec-96a7-4d1b-ab43-8460dbd1b8b4")
+	)
+	(fp_line
+		(start 3.88 -2.11)
+		(end 3.88 -1.89)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83eac489-32cf-4ab6-98b6-3ef7a78ee66e")
+	)
+	(fp_line
+		(start 0.68 -2.11)
+		(end 0.68 -1.89)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b29ad12d-45b4-4943-b2bf-f0122468523e")
+	)
+	(fp_line
+		(start -1.83 -2.11)
+		(end 6.39 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a5bdb5e1-ac71-48a7-a1eb-866519474374")
+	)
+	(fp_line
+		(start 6.39 1.36)
+		(end -1.83 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ccbea3c1-8cb3-42c1-a2bd-395821196813")
+	)
+	(fp_line
+		(start -1.83 1.36)
+		(end -1.83 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1231aa7b-144c-484a-bd1b-243394719579")
+	)
+	(fp_rect
+		(start -1.97 -2.25)
+		(end 6.53 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4ccaa180-35c6-47eb-8474-69034c21b9d0")
+	)
+	(fp_line
+		(start 3.88 -2)
+		(end 3.88 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5cb35dc-d60a-4349-82fa-781e018f13a5")
+	)
+	(fp_line
+		(start 0.68 -2)
+		(end 0.68 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "454d72a0-3188-4313-baf2-9d5d6d2f7b11")
+	)
+	(fp_rect
+		(start -1.72 -2)
+		(end 6.28 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "374b6c44-8a9e-4266-ab0f-a52734542f7b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.28 -0.38 0)
+		(layer "F.Fab")
+		(uuid "b28c9483-c052-4827-a545-d44950dc0929")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.71 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d3ca8083-2d49-4b60-a537-e9d567bd4124")
+	)
+	(pad "2" thru_hole oval
+		(at 2.28 0)
+		(size 1.71 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cc04543f-03c3-4130-970f-c0cfdb4b0d25")
+	)
+	(pad "3" thru_hole oval
+		(at 4.56 0)
+		(size 1.71 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0fda2aa3-8768-4951-bb9c-39c2d2688113")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/3DModels/TO-126-3_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
