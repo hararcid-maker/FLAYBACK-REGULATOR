@@ -1,0 +1,73 @@
+# 24 V / 60 W İzole Flyback Güç Kaynağı
+
+Demiryolu uygulamaları için tasarlanan, geniş giriş aralıklı, izole bir DC-DC dönüştürücü. Trenlerdeki değişken DC gerilimden sabit 24 V elde etmeyi amaçlar.
+
+## Teknik özellikler (tasarım hedefi)
+
+| Özellik | Değer |
+|---|---|
+| Giriş gerilimi | 28–154 V DC |
+| Çıkış | 24 V / 2,5 A (60 W) |
+| Topoloji | Akım kontrollü flyback |
+| Denetleyici / anahtar | UC3842 / IRFP460 MOSFET |
+| Anahtarlama frekansı | Yaklaşık 95 kHz (hesaplanan) |
+| Geri besleme | TL431 + PC817 (izole) |
+| Kart | 160 x 110 mm, 2 katman |
+
+## Neler yapıldı?
+
+**1. Simülasyon (LTspice)**
+- Devre farklı giriş gerilimi ve yüklerde denendi.
+- 110 V giriş, 60 W yükte çıkış yaklaşık 1 ms'de 24 V'a ulaştı.
+- 28 V giriş, 80 W yükte çıkış yaklaşık 2,2 ms'de 24 V'a ulaştı, 3,3 ms'den sonra sabitlendi.
+
+![LTspice çıkış gerilimi](Simulasyon/812.png)
+
+**2. Şema tasarımı (KiCad 9)**
+- **Güç katı:** Flyback trafo, MOSFET, RCD söndürücü ve paralel iki çıkış diyodu
+- **Kontrol:** UC3842 ile akım kontrolü ve eğim kompanzasyonu
+- **Geri besleme:** TL431 ve optokuplör; çıkış gerilimi trimpotla ayarlanabilir
+- **Başlatma:** MJE340 ve 18 V zener ile ilk besleme, sonrasında yardımcı sargı
+- **Korumalar:** Giriş sigortası, ters polarite diyodu, giriş/çıkış TVS diyotları, düşük gerilim koruması (UVLO), akım sınırı ve MOSFET kapı koruması
+
+**3. PCB tasarımı**
+- 79 parçaya footprint atandı ve kart üzerine yerleştirildi.
+- Primer ve sekonder taraflar ayrıldı, izolasyon bölgesi işaretlendi.
+- Ölçüm için 9 test noktası eklendi.
+
+**4. Dokümantasyon**
+- Sembol, footprint ve 3D modeller proje içine alındı.
+- Malzeme listesi ve linkli datasheet listesi hazırlandı.
+
+## Proje durumu
+
+- [x] LTspice simülasyonu
+- [x] Şema tasarımı
+- [x] Parça yerleşimi
+- [ ] Trafo (T1) seçimi ve footprinti
+- [ ] PCB yollarının çizilmesi
+- [ ] Prototip üretimi ve test
+
+> **Not:** Simülasyon ile KiCad şemasında bazı parça değerleri farklıdır. Simülasyonda LT1243 ve LT1431, kartta UC3842 ve TL431 kullanılmıştır. Çıkış kondansatörleri de farklı olduğundan yukarıdaki açılış süreleri yalnızca simülasyona aittir. Kart bu haliyle üretime hazır değildir.
+
+## Dosyalar
+
+| Dosya / klasör | İçerik |
+|---|---|
+| `FLAYBACK_arge.kicad_pro` | KiCad projesi (bunu açın) |
+| `FLAYBACK_arge.kicad_sch` | Şema |
+| `FLAYBACK_arge.kicad_pcb` | PCB |
+| [`DATASHEET_LISTESI.md`](DATASHEET_LISTESI.md) | Datasheet linkleri |
+| [`BOM.csv`](BOM.csv) | Malzeme listesi |
+| [`Libraries`](Libraries) | Semboller, footprintler, 3D modeller |
+| [`Simulasyon`](Simulasyon) | LTspice dosyası ve sonuç görseli |
+
+## Kullanım
+
+1. **Code → Download ZIP** ile projeyi indirip klasöre çıkarın.
+2. `FLAYBACK_arge.kicad_pro` dosyasını KiCad 9 ile açın. Ek kütüphane kurmak gerekmez.
+3. Simülasyon için `Simulasyon/Cizimm1_v10.asc` dosyasını LTspice ile açın. Giriş gerilimi ve yük `.param Vin=110 Pout=60` satırından değiştirilebilir.
+
+## Lisans
+
+`Libraries` içindeki KiCad kütüphane verileri CC-BY-SA 4.0 lisanslıdır (KiCad istisnası ile). Ayrıntı: [`LICENSE_KiCad.md`](Libraries/LICENSE_KiCad.md)
