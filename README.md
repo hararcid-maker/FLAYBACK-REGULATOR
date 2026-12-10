@@ -27,15 +27,17 @@ Simulasyon/               LTspice simülasyonu
 ```
 
 Semboller, footprintler ve 3D modeller proje içindeki `Libraries` klasöründen okunur; ayrıca kütüphane kurmak gerekmez.
-
-## LTspice sonuçları
-- **110 V, 60 W:** Çıkış yaklaşık 1 ms'de 24 V'a ulaşır.
-- **28 V, 80 W:** Çıkış yaklaşık 2,2 ms'de 24 V'a ulaşır, 3,3 ms'den sonra sabitlenir.
-
 `Simulasyon/Cizimm1_v10.asc` dosyasında `.param Vin=110 Pout=60` satırından giriş gerilimi ve çıkış gücü değiştirilebilir. Simülasyonda LT1243 ve LT1431 kullanılmıştır.
 
-## Durum
-Şema tamam, PCB'de parçalar yerleştirildi; yollar henüz çizilmedi. T1 (trafo) footprinti geçicidir, kart bu haliyle üretime verilmemelidir.
+## Güncellemeler (10.12.2026)
+
+- **Simülasyon yenilendi:** `Simulasyon/Flyback_24V_60W_SoftStart.asc` güncel çizimdir.
+  Sekonder tarafa yumuşak başlatma eklendi (Css 220 nF, Dss1/Dss2 1N4148, Rss 100k).
+  Sonuç: 28, 110 ve 154 V girişte çıkış ~22–25 ms'de, aşma yapmadan 24 V'a oturuyor.
+  `Cizimm1_v10.asc` eski sürümdür.
+- **Kontrolcü:** UC3843 (simülasyonda LT1243).
+- **BOM:** `Flyback 24 V 60 W BOM (pertinaks prototipi).xlsx` (direnc.net parçaları, datasheet linkleri).
+- **Test prosedürü:** `Flyback 24 V 60 W prototip test prosedürü.docx` (TP-FLY60-001, 10 test).
 
 ## Lisans
 `Libraries` içindeki KiCad kütüphane verileri: CC-BY-SA 4.0 (KiCad istisnası ile), bkz. `Libraries/LICENSE_KiCad.md`.
